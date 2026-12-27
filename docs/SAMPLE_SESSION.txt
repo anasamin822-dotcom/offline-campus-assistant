@@ -1,0 +1,20 @@
+Real terminal output, 27 December 2026, from a clean copy of this repo.
+Model: Qwen2.5-1.5B-Instruct Q4_K_M, llama.cpp, CPU only.
+
+$ python3 src/build_index.py
+52 pages -> 170 passages -> data/index_chunks_heading.json
+
+$ python3 src/ask.py --question "How many credits does Data Structures using C carry in Semester II?"
+Data Structures using C carries 4 credits in Semester II.
+
+Source: Page 5, Page 32
+
+--- retrieved pages: [5, 32, 39, 47] | 17.86s
+
+$ python3 src/ask.py --question "What is the annual tuition fee for the AI and Data Science programme?"
+Not found in the document.
+
+--- retrieved pages: [2, 3, 12] | 10.67s
+
+The second question is the important one. The fee is not in the document, and the assistant refuses
+instead of inventing a number. In a university office that behaviour is worth more than a fluent guess.
