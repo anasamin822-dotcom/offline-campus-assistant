@@ -1,0 +1,5 @@
+models/
+vendor/
+data/index_*.json
+__pycache__/
+*.pyc
